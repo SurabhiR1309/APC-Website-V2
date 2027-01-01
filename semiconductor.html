@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshar Placement Consultancy</title>
+
+  <!-- Premium fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="industries.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js" defer></script>
+  <script src="industries.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  
+</head>
+
+<body>
+
+
+<header class="site-header" id="siteHeader">
+  <div class="header-container">
+
+    <!-- COMPLETE BRAND IMAGE -->
+    <a href="home.html" class="brand" aria-label="Akshar Placement Consultancy home">
+      <img
+        src="images/Akshar Placement Consultancy Logo.png"
+        alt="Akshar Placement Consultancy"
+        class="brand-logo"
+      />
+    </a>
+
+    <!-- MOBILE MENU BUTTON -->
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="mainNav"
+      type="button"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- RIGHT ALIGNED NAVIGATION -->
+    <nav class="main-nav" id="mainNav">
+
+      <div class="nav-item">
+        <a href="#home" class="nav-link">Healthcare</a>
+      </div>
+
+      <div class="nav-item">
+        <a href="#why-akshar" class="nav-link">About Us</a>
+      </div>
+
+      <div class="nav-item">
+        <a href="healthcare.html" class="nav-link">
+          Healthcare & Project Hiring
+        </a>
+      </div>
+
+      <!-- OTHER INDUSTRIES -->
+      <div class="nav-item has-dropdown">
+        <a
+          href="industries.html"
+          class="nav-link dropdown-toggle"
+          aria-haspopup="true"
+          aria-expanded="false"
+        >
+          Other Industries
+          <span class="arrow"></span>
+        </a>
+
+        <div class="dropdown-menu">
+          <div class="dropdown-heading">Our Industry Expertise</div>
+          <a href="eng.html">Engineering, EPC & EV</a>
+          <a href="semiconductor.html">Semiconductor</a>
+          <a href="fmcg.html">FMCG & Food</a>
+          <a href="tech.html">AI/ML & Technology</a>
+          <a href="gcc.html">Global Capability Centres</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="cv.html" class="nav-link">Share Your CV</a>
+      </div>
+
+      <!-- ORANGE REQUIREMENT BUTTON -->
+      <div class="nav-item">
+        <a href="#contact-us" class="requirement-btn">
+          Share Your Requirement
+        </a>
+      </div>
+
+    </nav>
+  </div>
+</header>
+
+<!-- =========================================================
+     AKSHAR INDUSTRY PAGE: SEMICONDUCTOR
+     Only the middle of the page. The header and the footer come from the site.
+     Needs industry-pages.css and industry-pages.js. How to use it: START_HERE.txt
+     Keep the id "akshar-industry" and the two classes in the first line.
+
+     Title of the page:  Semiconductor Recruitment: Chip Design, Fab, OSAT | Akshar Placement Consultancy
+     Description:        We hire chip design, embedded, fab and OSAT engineers across India. Office in Ahmedabad, close to Sanand and Dholera.
+========================================================= -->
+
+<div class="aip aip-semiconductor" id="akshar-industry">
+
+  <!-- Screen 1: the posts. The picture stands in industry-pages.css. -->
+  <section class="aip-screen aip-posts-screen" aria-labelledby="aip-title">
+    <div class="aip-picture" aria-hidden="true"></div>
+
+    <div class="aip-top">
+      <h1 id="aip-title"><span class="aip-name">Semiconductor</span> <span>Machines make the chip.</span> <span>People make the yield.</span></h1>
+      <p>We find the people who run the tool, test the part and finish the design.</p>
+      <div class="aip-buttons">
+        <a class="aip-button aip-orange" href="home.html#contact">Share Your Requirement</a>
+        <a class="aip-button aip-outline" href="cv.html">Share Your CV</a>
+      </div>
+    </div>
+
+    <div class="aip-posts">
+      <div class="aip-posts-head">
+        <h2>Posts we fill</h2>
+        <p>Need another post? Just tell us.</p>
+      </div>
+      <div class="aip-groups">
+        <div>
+          <h3>Fab</h3>
+          <ul><li>Lithography Engineer</li><li>Etch Engineer</li><li>Yield Engineer</li><li>Equipment Engineer</li></ul>
+        </div>
+        <div>
+          <h3>OSAT and ATMP</h3>
+          <ul><li>Die Attach Engineer</li><li>Wire Bond Engineer</li><li>Test Engineer</li><li>Reliability Engineer</li></ul>
+        </div>
+        <div>
+          <h3>Chip design</h3>
+          <ul><li>RTL Design Engineer</li><li>Verification Engineer</li><li>Physical Design Engineer</li><li>DFT Engineer</li></ul>
+        </div>
+        <div>
+          <h3>Embedded</h3>
+          <ul><li>Firmware Engineer</li><li>Device Driver Engineer</li><li>Embedded Linux Engineer</li><li>PCB Design Engineer</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen 2: the problems -->
+  <section class="aip-screen aip-problems" aria-labelledby="aip-problems-title">
+    <div class="aip-head">
+      <h2 id="aip-problems-title"><span>The 3 biggest problems</span> <span>in semiconductor hiring.</span></h2>
+      <p><b>80%</b> of India’s semiconductor people have less than ten years of experience. Every company wants the other 20%.<small>Source: Quess Corp, The Chip Catalyst, 2025</small></p>
+    </div>
+
+    <div class="aip-three">
+      <article>
+        <svg viewBox="-1 0 402 114" preserveAspectRatio="xMinYMid meet" aria-hidden="true" focusable="false"><path d="M2 29V11l13-8v8l13-8v8l13-8v26z" class="aip-d-o"/><path d="M2 69V51l13-8v8l13-8v8l13-8v26z" class="aip-d-o"/><path d="M2 109V91l13-8v8l13-8v8l13-8v26z" class="aip-d-o"/><path d="M46 18C120 18 150 50 214 54M46 58H214M46 98C120 98 150 66 214 62" class="aip-d-w"/><g class="aip-d-wm" transform="translate(236 48) scale(1)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g><g class="aip-d-wm" transform="translate(262 48) scale(1)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g><g class="aip-d-wm" transform="translate(288 48) scale(1)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g><g class="aip-d-wm" transform="translate(249 84) scale(1)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g><g class="aip-d-wm" transform="translate(275 84) scale(1)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g><text x="306" y="52" text-anchor="start">The same</text><text x="306" y="71" text-anchor="start">few names</text></svg>
+        <h3><span>New plants.</span> <span>Very few trained people.</span></h3>
+        <p>Chip plants are new in India. So every company calls the same few engineers, and their salary goes up each time.</p>
+      </article>
+      <article>
+        <svg viewBox="-1 0 402 114" preserveAspectRatio="xMinYMid meet" aria-hidden="true" focusable="false"><text x="0" y="18" text-anchor="start">You ask for</text><rect x="0" y="30" width="98" height="46" rx="4" class="aip-d-wb"/><text x="49" y="58" class="aip-d-dk" text-anchor="middle">DFT</text><text x="160" y="18" text-anchor="start">You get</text><path d="M106 53H146" class="aip-d-w"/><g style="--i:1"><rect x="160" y="30" width="76" height="46" rx="4" class="aip-d-sb"/><text x="198" y="58" class="aip-d-b" text-anchor="middle">RTL</text><path d="M191.5 89.5l13 13M204.5 89.5l-13 13" class="aip-d-x"/></g><g style="--i:2"><rect x="242" y="30" width="76" height="46" rx="4" class="aip-d-sb"/><text x="280" y="58" class="aip-d-b" text-anchor="middle">Layout</text><path d="M273.5 89.5l13 13M286.5 89.5l-13 13" class="aip-d-x"/></g><g style="--i:3"><rect x="324" y="30" width="76" height="46" rx="4" class="aip-d-sb"/><text x="362" y="58" class="aip-d-b" text-anchor="middle">PCB</text><path d="M355.5 89.5l13 13M368.5 89.5l-13 13" class="aip-d-x"/></g></svg>
+        <h3><span>You ask for one skill.</span> <span>You get another.</span></h3>
+        <p>You need a DFT engineer. You get CVs of design engineers. For many consultants it all sounds the same, and your team loses hours.</p>
+      </article>
+      <article>
+        <svg viewBox="-1 0 402 114" preserveAspectRatio="xMinYMid meet" aria-hidden="true" focusable="false"><rect x="0" y="32" width="96" height="46" rx="4" class="aip-d-wb"/><text x="48" y="60" class="aip-d-dk" text-anchor="middle">Your post</text><text x="346" y="18" class="aip-d-hb" text-anchor="middle">Seniors</text><g class="aip-d-om" transform="translate(166 66) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g><g class="aip-d-om" transform="translate(190 66) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g><g class="aip-d-om" transform="translate(214 66) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g><g class="aip-d-om" transform="translate(238 66) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g><g class="aip-d-om" transform="translate(262 66) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g><g class="aip-d-wm" transform="translate(318 66) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g><g class="aip-d-wm" transform="translate(346 66) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g><g class="aip-d-wm" transform="translate(374 66) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g><text x="214" y="18" text-anchor="middle">Freshers</text><path d="M146 55H108M117 47l-9 8 9 8" class="aip-d-w"/><path d="M290 26V84" class="aip-d-d"/><text x="214" y="102" text-anchor="middle">Apply</text><text x="346" y="102" text-anchor="middle">At work</text></svg>
+        <h3><span>Freshers apply.</span> <span>Senior engineers do not.</span></h3>
+        <p>Good chip design engineers already have a job. They do not check job portals. So you get a hundred CVs, and nobody to interview.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Screen 3: the answers -->
+  <section class="aip-screen aip-answers" aria-labelledby="aip-answers-title">
+    <div class="aip-head">
+      <h2 id="aip-answers-title">Why Akshar? We have an answer for all three.</h2>
+      <p><b>110+ companies</b> have worked with us since 2019.<small>Office in Ahmedabad. Hiring across India.</small></p>
+    </div>
+
+    <div class="aip-three">
+      <article>
+        <svg viewBox="-1 0 402 114" preserveAspectRatio="xMinYMid meet" aria-hidden="true" focusable="false"><text x="0" y="25" class="aip-d-b" text-anchor="start">Solar cells</text><path d="M104 20L188 58" class="aip-d-h aip-d-r" pathLength="1"/><text x="0" y="63" class="aip-d-b" text-anchor="start">Electronics</text><path d="M104 58L188 58" class="aip-d-h aip-d-r" pathLength="1"/><text x="0" y="101" class="aip-d-b" text-anchor="start">Clean rooms</text><path d="M104 96L188 58" class="aip-d-h aip-d-r" pathLength="1"/><path d="M196 69V51l13-8v8l13-8v8l13-8v26z" class="aip-d-n aip-d-f"/><g class="aip-d-n" style="--i:1"><g class="aip-d-fm" transform="translate(262 64) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g></g><g class="aip-d-n" style="--i:2"><g class="aip-d-fm" transform="translate(288 64) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g></g><g class="aip-d-n" style="--i:3"><g class="aip-d-fm" transform="translate(314 64) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g></g><g class="aip-d-n" style="--i:4"><g class="aip-d-fm" transform="translate(340 64) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g></g><g class="aip-d-n" style="--i:5"><g class="aip-d-fm" transform="translate(366 64) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g></g><g class="aip-d-n" style="--i:6"><g class="aip-d-fm" transform="translate(392 64) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g></g><text x="327" y="96" text-anchor="middle">New people for you</text></svg>
+        <p class="aip-quote">“New plants. Very few trained people.”</p>
+        <h3>We also look in similar plants.</h3>
+        <p>Solar cells, electronics, pharma clean rooms. We tell you what these engineers already know and what they still have to learn.</p>
+      </article>
+      <article>
+        <svg viewBox="-1 0 402 114" preserveAspectRatio="xMinYMid meet" aria-hidden="true" focusable="false"><text x="0" y="18" text-anchor="start">Full details</text><rect x="0" y="30" width="98" height="46" rx="4" class="aip-d-f"/><text x="49" y="58" class="aip-d-iv" text-anchor="middle">DFT</text><text x="160" y="18" text-anchor="start">You get</text><path d="M106 53H146" class="aip-d-h aip-d-r" pathLength="1"/><g class="aip-d-n" style="--i:1"><rect x="160" y="30" width="76" height="46" rx="4" class="aip-d-sg"/><text x="198" y="58" class="aip-d-b" text-anchor="middle">DFT</text><g class="aip-d-n" style="--i:0"><circle cx="198" cy="96" r="10" class="aip-d-f"/><path d="M193.4 96.2l3.3 3.3 6-6.6" class="aip-d-k"/></g></g><g class="aip-d-n" style="--i:2"><rect x="242" y="30" width="76" height="46" rx="4" class="aip-d-sg"/><text x="280" y="58" class="aip-d-b" text-anchor="middle">DFT</text><g class="aip-d-n" style="--i:0"><circle cx="280" cy="96" r="10" class="aip-d-f"/><path d="M275.4 96.2l3.3 3.3 6-6.6" class="aip-d-k"/></g></g><g class="aip-d-n" style="--i:3"><rect x="324" y="30" width="76" height="46" rx="4" class="aip-d-sg"/><text x="362" y="58" class="aip-d-b" text-anchor="middle">DFT</text><g class="aip-d-n" style="--i:0"><circle cx="362" cy="96" r="10" class="aip-d-f"/><path d="M357.4 96.2l3.3 3.3 6-6.6" class="aip-d-k"/></g></g></svg>
+        <p class="aip-quote">“You ask for one skill. You get another.”</p>
+        <h3>We take the full details first.</h3>
+        <p>Which chip, which block, which tool. From your technical person if possible, otherwise from your HR. After that you get CVs only for that work.</p>
+      </article>
+      <article>
+        <svg viewBox="-1 0 402 114" preserveAspectRatio="xMinYMid meet" aria-hidden="true" focusable="false"><rect x="0" y="32" width="96" height="46" rx="4" class="aip-d-f"/><text x="48" y="60" class="aip-d-iv" text-anchor="middle">Your post</text><text x="346" y="18" class="aip-d-b" text-anchor="middle">Seniors</text><path d="M104 55H288" class="aip-d-h aip-d-r" pathLength="1"/><text x="196" y="42" text-anchor="middle">We call them, quietly</text><g class="aip-d-n" style="--i:2"><g class="aip-d-fm" transform="translate(318 66) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g></g><g class="aip-d-n" style="--i:3"><g class="aip-d-fm" transform="translate(346 66) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g></g><g class="aip-d-n" style="--i:4"><g class="aip-d-fm" transform="translate(374 66) scale(1.05)"><circle cx="0" cy="-15" r="6"/><path d="M-9.5 8v-3.5a9.5 9.5 0 0 1 19 0V8z"/></g></g><g class="aip-d-n" style="--i:4"><circle cx="318" cy="96" r="10" class="aip-d-f"/><path d="M313.4 96.2l3.3 3.3 6-6.6" class="aip-d-k"/></g><g class="aip-d-n" style="--i:5"><circle cx="346" cy="96" r="10" class="aip-d-f"/><path d="M341.4 96.2l3.3 3.3 6-6.6" class="aip-d-k"/></g><g class="aip-d-n" style="--i:6"><circle cx="374" cy="96" r="10" class="aip-d-f"/><path d="M369.4 96.2l3.3 3.3 6-6.6" class="aip-d-k"/></g></svg>
+        <p class="aip-quote">“Freshers apply. Senior engineers do not.”</p>
+        <h3>We call the ones who do not apply.</h3>
+        <p>We find out who does this work today, and call them one by one, quietly. You meet the ones who are ready to move.</p>
+      </article>
+    </div>
+
+    <div class="aip-how">
+      <div class="aip-steps">
+        <h2>How we work</h2>
+        <ol>
+          <li><b>You call</b> We ask about the work, the place and the salary.</li>
+          <li><b>We search</b> Quietly, among people who already do this job.</li>
+          <li><b>We check</b> Skill, salary, notice and the reason to move.</li>
+          <li><b>You meet 3 to 5</b> Only people who fit.</li>
+          <li><b>We stay in touch</b> Through the notice period and after joining.</li>
+        </ol>
+      </div>
+      <div class="aip-call">
+        <p>Which post is open in your chip team?</p>
+        <a class="aip-button aip-orange" href="home.html#contact">Share Your Requirement</a>
+        <a class="aip-phone" href="tel:+919426600061">or call +91 94266 00061</a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer class="akshar-footer" id="footer">
+
+    <div class="footer-main">
+
+        <!-- COLUMN 1: BRANDING -->
+        <div class="footer-brand">
+
+            <a href="#home" class="footer-logo">
+                <img src="images/Akshar AC Icon 8000px.png"
+                     alt="Akshar Placement Consultancy">
+            </a>
+
+            <h3 class="footer-brand-heading">
+                Connecting Talent.<br>
+                <span>Building Futures.</span>
+            </h3>
+
+            <p class="footer-description">
+                Akshar Placement Consultancy connects exceptional
+                talent with organizations through meaningful
+                recruitment partnerships and people-focused
+                talent solutions.
+            </p>
+
+        </div>
+
+
+        <!-- COLUMN 2: INDUSTRIES -->
+        <div class="footer-column footer-industries">
+
+            <h4>Our Expertise</h4>
+
+            <ul>
+                <li><a href="#healthcare">Healthcare</a></li>
+                <li><a href="#engineering">Engineering, EPC & EV</a></li>
+                <li><a href="#semiconductor">Semiconductor</a></li>
+                <li><a href="#fmcg">FMCG & Food</a></li>
+                <li><a href="#it">AI/ML & Technology</a></li>
+                <li><a href="#gcc">Global Capability Centres</a></li>
+            </ul>
+
+        </div>
+
+
+        <!-- COLUMN 3: CONTACT -->
+        <div class="footer-column footer-contact">
+
+            <h4>Let's Connect</h4>
+
+            <p class="footer-contact-intro">
+                Looking for the right talent or your next
+                career opportunity? Let's connect.
+            </p>
+
+            <div class="footer-contact-list">
+
+                <a href="tel:+919426600061" class="footer-contact-item">
+                    <span class="footer-contact-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </span>
+                    <span>+91 94266 00061</span>
+                </a>
+
+                <a href="mailto:hr@aksharbaps.com" class="footer-contact-item">
+                    <span class="footer-contact-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </span>
+                    <span>hr@aksharbaps.com</span>
+                </a>
+
+                <div class="footer-contact-item">
+                    <span class="footer-contact-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </span>
+                    <span>Ahmedabad, Gujarat, India</span>
+                </div>
+
+                <a href="https://www.linkedin.com/company/YOUR-PAGE/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="footer-contact-item">
+
+                    <span class="footer-contact-icon">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </span>
+                    <span>LinkedIn</span>
+
+                </a>
+
+                <a href="https://twitter.com/YOUR-PAGE"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="footer-contact-item">
+
+                    <span class="footer-contact-icon">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </span>
+                    <span>Twitter</span>
+
+                </a>
+
+            </div>
+
+            <a href="#contact" class="footer-cta">
+                Share a Requirement
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- BOTTOM BAR -->
+    <div class="footer-bottom">
+
+        <p>
+            © <span id="footer-year"></span>
+            Akshar Placement Consultancy.
+            All Rights Reserved.
+        </p>
+
+        <div class="footer-bottom-links">
+            <a href="#privacy-policy">Privacy Policy</a>
+            <span></span>
+            <a href="#terms">Terms & Conditions</a>
+        </div>
+
+        <p class="footer-tagline">
+            Your Success, Our Purpose.
+        </p>
+
+    </div>
+
+</footer>
+
+
+</body>
+</html>

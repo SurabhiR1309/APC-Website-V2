@@ -1,0 +1,376 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshar Placement Consultancy</title>
+
+  <!-- Premium fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="industries.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js" defer></script>
+  <script src="industries.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  
+</head>
+
+<body>
+
+
+
+
+
+<header class="site-header" id="siteHeader">
+  <div class="header-container">
+
+    <!-- COMPLETE BRAND IMAGE -->
+    <a href="#home" class="brand" aria-label="Akshar Placement Consultancy home">
+      <img
+        src="images/Akshar Placement Consultancy Logo.png"
+        alt="Akshar Placement Consultancy"
+        class="brand-logo"
+      />
+    </a>
+
+    <!-- MOBILE MENU BUTTON -->
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="mainNav"
+      type="button"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- RIGHT ALIGNED NAVIGATION -->
+    <nav class="main-nav" id="mainNav">
+
+      <div class="nav-item">
+        <a href="#home" class="nav-link">Healthcare</a>
+      </div>
+
+      <div class="nav-item">
+        <a href="#why-akshar" class="nav-link">About Us</a>
+      </div>
+
+      <div class="nav-item">
+        <a href="healthcare.html" class="nav-link">
+          Healthcare & Project Hiring
+        </a>
+      </div>
+
+      <!-- OTHER INDUSTRIES -->
+      <div class="nav-item has-dropdown">
+        <a
+          href="industries.html"
+          class="nav-link dropdown-toggle"
+          aria-haspopup="true"
+          aria-expanded="false"
+        >
+          Other Industries
+          <span class="arrow"></span>
+        </a>
+
+        <div class="dropdown-menu">
+          <div class="dropdown-heading">Our Industry Expertise</div>
+          <a href="industries.html#engineering">Engineering, EPC & EV</a>
+          <a href="industries.html#semiconductor">Semiconductor</a>
+          <a href="industries.html#fmcg">FMCG & Food</a>
+          <a href="industries.html#technology">AI/ML & Technology</a>
+          <a href="industries.html#gcc">Global Capability Centres</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="cv.html" class="nav-link">Share Your CV</a>
+      </div>
+
+      <!-- ORANGE REQUIREMENT BUTTON -->
+      <div class="nav-item">
+        <a href="#contact-us" class="requirement-btn">
+          Share Your Requirement
+        </a>
+      </div>
+
+    </nav>
+  </div>
+</header>
+
+
+
+<!-- =========================================================
+     AKSHAR INDUSTRY PAGE: FMCG & FOOD
+     Only the middle of the page. The header and the footer come from the site.
+     Needs industry-pages.css and industry-pages.js. How to use it: START_HERE.txt
+     Keep the id "akshar-industry" and the two classes in the first line.
+
+     Title of the page:  FMCG & Food Recruitment | Akshar Placement Consultancy
+     Description:        We hire plant heads, QA managers, food technologists, sales and supply chain managers for FMCG and food companies across India.
+========================================================= -->
+
+<div class="aip aip-fmcg" id="akshar-industry">
+
+  <!-- Screen 1: the posts. The picture stands in industry-pages.css. -->
+  <section class="aip-screen aip-posts-screen" aria-labelledby="aip-title">
+    <div class="aip-picture" aria-hidden="true"></div>
+
+    <div class="aip-top">
+      <h1 id="aip-title"><span class="aip-name">FMCG &amp; Food</span> <span>Make&nbsp;it. Check&nbsp;it. Sell&nbsp;it.</span> <span>We find the people for all three.</span></h1>
+      <p>We fill the posts that keep the line running, the audit clean and the shelf full.</p>
+      <div class="aip-buttons">
+        <a class="aip-button aip-orange" href="home.html#contact">Share Your Requirement</a>
+        <a class="aip-button aip-outline" href="cv.html">Share Your CV</a>
+      </div>
+    </div>
+
+    <div class="aip-posts">
+      <div class="aip-posts-head">
+        <h2>Posts we fill</h2>
+        <p>Need another post? Just tell us.</p>
+      </div>
+      <div class="aip-groups">
+        <div>
+          <h3>Production</h3>
+          <ul><li>Plant Head</li><li>Production Manager</li><li>Shift In-charge</li><li>Maintenance Engineer</li></ul>
+        </div>
+        <div>
+          <h3>Quality and food safety</h3>
+          <ul><li>QA Manager</li><li>Food Technologist</li><li>Microbiologist</li><li>Regulatory Executive</li></ul>
+        </div>
+        <div>
+          <h3>Sales</h3>
+          <ul><li>Regional Sales Manager</li><li>Area Sales Manager</li><li>Key Account Manager</li><li>Export Manager</li></ul>
+        </div>
+        <div>
+          <h3>Supply chain</h3>
+          <ul><li>Supply Chain Manager</li><li>Purchase Manager</li><li>Warehouse Manager</li><li>Demand Planner</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen 2: the problems -->
+  <section class="aip-screen aip-problems" aria-labelledby="aip-problems-title">
+    <div class="aip-head">
+      <h2 id="aip-problems-title"><span>The 3 biggest problems</span> <span>in FMCG and food hiring.</span></h2>
+      <p>Job posts for food safety people went up <b>94%</b> in just three months, July to September 2026.<small>Source: Apna job data, reported in October 2026</small></p>
+    </div>
+
+    <div class="aip-three">
+      <article>
+        <svg viewBox="-1 0 402 114" preserveAspectRatio="xMinYMid meet" aria-hidden="true" focusable="false"><circle cx="14" cy="16" r="6" class="aip-d-wf"/><circle cx="40" cy="42" r="6" class="aip-d-wf"/><circle cx="22" cy="70" r="6" class="aip-d-wf"/><circle cx="62" cy="14" r="6" class="aip-d-wf"/><circle cx="74" cy="58" r="6" class="aip-d-wf"/><circle cx="50" cy="84" r="6" class="aip-d-wf"/><circle cx="98" cy="34" r="6" class="aip-d-wf"/><circle cx="104" cy="78" r="6" class="aip-d-wf"/><circle cx="126" cy="12" r="6" class="aip-d-wf"/><circle cx="132" cy="54" r="6" class="aip-d-wf"/><circle cx="150" cy="86" r="6" class="aip-d-wf"/><circle cx="158" cy="30" r="6" class="aip-d-wf"/><circle cx="176" cy="64" r="6" class="aip-d-wf"/><circle cx="190" cy="12" r="6" class="aip-d-wf"/><circle cx="204" cy="42" r="6" class="aip-d-wf"/><circle cx="206" cy="84" r="6" class="aip-d-wf"/><circle cx="238" cy="26" r="6" class="aip-d-o"/><circle cx="262" cy="54" r="6" class="aip-d-o"/><circle cx="246" cy="78" r="6" class="aip-d-o"/><circle cx="284" cy="20" r="6" class="aip-d-o"/><circle cx="296" cy="72" r="6" class="aip-d-o"/><circle cx="312" cy="44" r="6" class="aip-d-o"/><circle cx="330" cy="18" r="6" class="aip-d-o"/><circle cx="338" cy="78" r="6" class="aip-d-o"/><circle cx="356" cy="50" r="6" class="aip-d-o"/><path d="M222 6Q292 -4 374 8Q392 48 370 90Q292 98 226 90Q212 48 222 6z" class="aip-d-x2"/><text x="298" y="111" class="aip-d-hb" text-anchor="middle">No manager here</text></svg>
+        <h3><span>The sales manager leaves.</span> <span>Orders go down.</span></h3>
+        <p>Sales people change jobs often. Until a new one comes, nobody meets the distributor and nobody visits the shops.</p>
+      </article>
+      <article>
+        <svg viewBox="-1 0 402 114" preserveAspectRatio="xMinYMid meet" aria-hidden="true" focusable="false"><rect x="0" y="26" width="150" height="50" rx="4" class="aip-d-sb"/><text x="18" y="56" class="aip-d-b" text-anchor="start">Certificate</text><path d="M122.5 51l5.4 5.6 10-11" class="aip-d-w"/><path d="M162 51H228" class="aip-d-d"/><rect x="240" y="26" width="160" height="50" rx="4" class="aip-d-xb"/><text x="320" y="56" class="aip-d-hb" text-anchor="middle">Real audit?</text><text x="75" y="102" text-anchor="middle">On the CV</text><text x="320" y="102" text-anchor="middle">At your plant</text></svg>
+        <h3><span>The certificate is there.</span> <span>The audit experience is not.</span></h3>
+        <p>FSSAI or an export buyer can come any day. Many quality people know the rules, but have never handled an audit themselves.</p>
+      </article>
+      <article>
+        <svg viewBox="-1 0 402 114" preserveAspectRatio="xMinYMid meet" aria-hidden="true" focusable="false"><g style="--i:1"><rect x="0" y="30" width="128" height="44" rx="4" class="aip-d-sb"/><text x="64" y="57" class="aip-d-b" text-anchor="middle">6 am to 2 pm</text></g><g style="--i:1"><rect x="136" y="30" width="128" height="44" rx="4" class="aip-d-sb"/><text x="200" y="57" class="aip-d-b" text-anchor="middle">2 pm to 10 pm</text></g><g style="--i:1"><rect x="272" y="30" width="128" height="44" rx="4" class="aip-d-xb"/><text x="336" y="57" class="aip-d-hb" text-anchor="middle">10 pm to 6 am</text></g><text x="64" y="20" text-anchor="middle">Filled</text><text x="200" y="20" text-anchor="middle">Filled</text><text x="336" y="20" class="aip-d-hb" text-anchor="middle">Empty</text><text x="336" y="98" text-anchor="middle">Again</text></svg>
+        <h3><span>They join.</span> <span>In two months they leave.</span></h3>
+        <p>The plant is far from town and the line runs at night. Nobody told them clearly before they joined.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Screen 3: the answers -->
+  <section class="aip-screen aip-answers" aria-labelledby="aip-answers-title">
+    <div class="aip-head">
+      <h2 id="aip-answers-title">Why Akshar? We have an answer for all three.</h2>
+      <p><b>110+ companies</b> have worked with us since 2019.<small>Office in Ahmedabad. Hiring across India.</small></p>
+    </div>
+
+    <div class="aip-three">
+      <article>
+        <svg viewBox="-1 0 402 114" preserveAspectRatio="xMinYMid meet" aria-hidden="true" focusable="false"><circle cx="14" cy="16" r="6" class="aip-d-wf"/><circle cx="40" cy="42" r="6" class="aip-d-wf"/><circle cx="22" cy="70" r="6" class="aip-d-wf"/><circle cx="62" cy="14" r="6" class="aip-d-wf"/><circle cx="74" cy="58" r="6" class="aip-d-wf"/><circle cx="50" cy="84" r="6" class="aip-d-wf"/><circle cx="98" cy="34" r="6" class="aip-d-wf"/><circle cx="104" cy="78" r="6" class="aip-d-wf"/><circle cx="126" cy="12" r="6" class="aip-d-wf"/><circle cx="132" cy="54" r="6" class="aip-d-wf"/><circle cx="150" cy="86" r="6" class="aip-d-wf"/><circle cx="158" cy="30" r="6" class="aip-d-wf"/><circle cx="176" cy="64" r="6" class="aip-d-wf"/><circle cx="190" cy="12" r="6" class="aip-d-wf"/><circle cx="204" cy="42" r="6" class="aip-d-wf"/><circle cx="206" cy="84" r="6" class="aip-d-wf"/><circle cx="238" cy="26" r="6.8" class="aip-d-n aip-d-f" style="--i:0"/><circle cx="262" cy="54" r="6.8" class="aip-d-n aip-d-f" style="--i:0.7"/><circle cx="246" cy="78" r="6.8" class="aip-d-n aip-d-f" style="--i:1.4"/><circle cx="284" cy="20" r="6.8" class="aip-d-n aip-d-f" style="--i:2.0999999999999996"/><circle cx="296" cy="72" r="6.8" class="aip-d-n aip-d-f" style="--i:2.8"/><circle cx="312" cy="44" r="6.8" class="aip-d-n aip-d-f" style="--i:3.5"/><circle cx="330" cy="18" r="6.8" class="aip-d-n aip-d-f" style="--i:4.199999999999999"/><circle cx="338" cy="78" r="6.8" class="aip-d-n aip-d-f" style="--i:4.8999999999999995"/><circle cx="356" cy="50" r="6.8" class="aip-d-n aip-d-f" style="--i:5.6"/><path d="M222 6Q292 -4 374 8Q392 48 370 90Q292 98 226 90Q212 48 222 6z" class="aip-d-n aip-d-h2"/><text x="298" y="111" class="aip-d-hb" text-anchor="middle">A manager who stays</text></svg>
+        <p class="aip-quote">“The sales manager leaves. Orders go down.”</p>
+        <h3>We look for someone who will stay.</h3>
+        <p>Where do they want to be in five years? How long did they stay in each job, and why did they leave? The answers show who will stay.</p>
+      </article>
+      <article>
+        <svg viewBox="-1 0 402 114" preserveAspectRatio="xMinYMid meet" aria-hidden="true" focusable="false"><g class="aip-d-n" style="--i:0"><circle cx="11" cy="18" r="10" class="aip-d-f"/><path d="M6.4 18.2l3.3 3.3 6-6.6" class="aip-d-k"/></g><text x="36" y="23" class="aip-d-b" text-anchor="start">Who came for the audit</text><g class="aip-d-n" style="--i:1"><circle cx="11" cy="56" r="10" class="aip-d-f"/><path d="M6.4 56.2l3.3 3.3 6-6.6" class="aip-d-k"/></g><text x="36" y="61" class="aip-d-b" text-anchor="start">What was found</text><g class="aip-d-n" style="--i:2"><circle cx="11" cy="94" r="10" class="aip-d-f"/><path d="M6.4 94.2l3.3 3.3 6-6.6" class="aip-d-k"/></g><text x="36" y="99" class="aip-d-b" text-anchor="start">What they corrected</text></svg>
+        <p class="aip-quote">“The certificate is there. The audit experience is not.”</p>
+        <h3>We ask about their last audit.</h3>
+        <p>Who came, what was found, what they corrected. A person who did the work can explain it in five minutes.</p>
+      </article>
+      <article>
+        <svg viewBox="-1 0 402 114" preserveAspectRatio="xMinYMid meet" aria-hidden="true" focusable="false"><g style="--i:1"><rect x="0" y="30" width="128" height="44" rx="4" class="aip-d-sb"/><text x="64" y="57" class="aip-d-b" text-anchor="middle">6 am to 2 pm</text></g><g style="--i:1"><rect x="136" y="30" width="128" height="44" rx="4" class="aip-d-sb"/><text x="200" y="57" class="aip-d-b" text-anchor="middle">2 pm to 10 pm</text></g><g class="aip-d-n" style="--i:1"><rect x="272" y="30" width="128" height="44" rx="4" class="aip-d-f"/><text x="336" y="57" class="aip-d-iv" text-anchor="middle">10 pm to 6 am</text></g><text x="64" y="20" text-anchor="middle">Filled</text><text x="200" y="20" text-anchor="middle">Filled</text><text x="336" y="20" class="aip-d-hb" text-anchor="middle">Filled</text><text x="336" y="98" text-anchor="middle">From the next town</text></svg>
+        <p class="aip-quote">“They join. In two months they leave.”</p>
+        <h3>We tell them everything in the first call.</h3>
+        <p>Night shift, distance, bus, weekly off. We search in the towns near your plant first. You meet only people who said yes to all of it.</p>
+      </article>
+    </div>
+
+    <div class="aip-how">
+      <div class="aip-steps">
+        <h2>How we work</h2>
+        <ol>
+          <li><b>You call</b> We ask about the work, the place and the salary.</li>
+          <li><b>We search</b> Quietly, among people who already do this job.</li>
+          <li><b>We check</b> Skill, salary, notice and the reason to move.</li>
+          <li><b>You meet 3 to 5</b> Only people who fit.</li>
+          <li><b>We stay in touch</b> Through the notice period and after joining.</li>
+        </ol>
+      </div>
+      <div class="aip-call">
+        <p>Which post is open in your company?</p>
+        <a class="aip-button aip-orange" href="home.html#contact">Share Your Requirement</a>
+        <a class="aip-phone" href="tel:+919426600061">or call +91 94266 00061</a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+
+<footer class="akshar-footer" id="footer">
+
+    <div class="footer-main">
+
+        <!-- COLUMN 1: BRANDING -->
+        <div class="footer-brand">
+
+            <a href="#home" class="footer-logo">
+                <img src="images/Akshar AC Icon 8000px.png"
+                     alt="Akshar Placement Consultancy">
+            </a>
+
+            <h3 class="footer-brand-heading">
+                Connecting Talent.<br>
+                <span>Building Futures.</span>
+            </h3>
+
+            <p class="footer-description">
+                Akshar Placement Consultancy connects exceptional
+                talent with organizations through meaningful
+                recruitment partnerships and people-focused
+                talent solutions.
+            </p>
+
+        </div>
+
+
+        <!-- COLUMN 2: INDUSTRIES -->
+        <div class="footer-column footer-industries">
+
+            <h4>Our Expertise</h4>
+
+            <ul>
+                <li><a href="#healthcare">Healthcare</a></li>
+                <li><a href="#engineering">Engineering, EPC & EV</a></li>
+                <li><a href="#semiconductor">Semiconductor</a></li>
+                <li><a href="#fmcg">FMCG & Food</a></li>
+                <li><a href="#it">AI/ML & Technology</a></li>
+                <li><a href="#gcc">Global Capability Centres</a></li>
+            </ul>
+
+        </div>
+
+
+        <!-- COLUMN 3: CONTACT -->
+        <div class="footer-column footer-contact">
+
+            <h4>Let's Connect</h4>
+
+            <p class="footer-contact-intro">
+                Looking for the right talent or your next
+                career opportunity? Let's connect.
+            </p>
+
+            <div class="footer-contact-list">
+
+                <a href="tel:+919426600061" class="footer-contact-item">
+                    <span class="footer-contact-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </span>
+                    <span>+91 94266 00061</span>
+                </a>
+
+                <a href="mailto:hr@aksharbaps.com" class="footer-contact-item">
+                    <span class="footer-contact-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </span>
+                    <span>hr@aksharbaps.com</span>
+                </a>
+
+                <div class="footer-contact-item">
+                    <span class="footer-contact-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </span>
+                    <span>Ahmedabad, Gujarat, India</span>
+                </div>
+
+                <a href="https://www.linkedin.com/company/YOUR-PAGE/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="footer-contact-item">
+
+                    <span class="footer-contact-icon">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </span>
+                    <span>LinkedIn</span>
+
+                </a>
+
+                <a href="https://twitter.com/YOUR-PAGE"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="footer-contact-item">
+
+                    <span class="footer-contact-icon">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </span>
+                    <span>Twitter</span>
+
+                </a>
+
+            </div>
+
+            <a href="#contact" class="footer-cta">
+                Share a Requirement
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- BOTTOM BAR -->
+    <div class="footer-bottom">
+
+        <p>
+            © <span id="footer-year"></span>
+            Akshar Placement Consultancy.
+            All Rights Reserved.
+        </p>
+
+        <div class="footer-bottom-links">
+            <a href="#privacy-policy">Privacy Policy</a>
+            <span></span>
+            <a href="#terms">Terms & Conditions</a>
+        </div>
+
+        <p class="footer-tagline">
+            Your Success, Our Purpose.
+        </p>
+
+    </div>
+
+</footer>
+
+
+</body>
+</html>

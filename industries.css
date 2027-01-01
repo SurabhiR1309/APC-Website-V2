@@ -1,0 +1,1139 @@
+/* =========================================================
+   AKSHAR INDUSTRY PAGES
+   One file for all five pages, and for HTML, PHP and WordPress.
+   Every rule begins with #akshar-industry.aip: nothing else on the site changes,
+   and the site or theme cannot change these pages. Keep the id and the class in the HTML.
+========================================================= */
+
+@font-face {
+  font-family: 'Akshar Manrope';
+  src: url('../fonts/manrope.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+/* ---------- Clean start: forget the rules of the site around it ---------- */
+
+#akshar-industry.aip {
+  all: initial;
+  box-sizing: border-box;
+}
+
+#akshar-industry.aip *:not(svg, svg *),
+#akshar-industry.aip *::before,
+#akshar-industry.aip *::after {
+  all: revert;
+  box-sizing: border-box;
+}
+
+#akshar-industry.aip svg {
+  float: none;
+  min-width: 0;
+  min-height: 0;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  opacity: 1;
+  transform: none;
+}
+
+#akshar-industry.aip svg * {
+  opacity: 1;
+  stroke: none;
+  stroke-dasharray: none;
+  stroke-dashoffset: 0;
+  transition: none;
+  letter-spacing: normal;
+  word-spacing: normal;
+  text-transform: none;
+  text-shadow: none;
+  font-style: normal;
+  font-variant: normal;
+}
+
+/* Only for the box around the page in WordPress */
+.akshar-page {
+  margin-block: 0 !important;
+}
+
+/* ---------- The five industries: colours and picture. Nothing else is different. ---------- */
+
+#akshar-industry.aip.aip-engineering {
+  --deep: #0d3b34;
+  --dark: #061f1c;
+  --glow: #1b5f54;
+  --on: #86e2c6;
+  --ac: #08745d;
+  --tint: #eaf4f1;
+  --up: -16%;
+}
+
+#akshar-industry.aip.aip-engineering .aip-picture {
+  background-image: url('images/industry-engineering.webp');
+  background-position: 62% 60%;
+}
+
+#akshar-industry.aip.aip-semiconductor {
+  --deep: #07304f;
+  --dark: #041a30;
+  --glow: #0f527f;
+  --on: #6fd0ff;
+  --ac: #0a66a8;
+  --tint: #e9f3fa;
+  --up: -14%;
+}
+
+#akshar-industry.aip.aip-semiconductor .aip-picture {
+  background-image: url('images/industry-semiconductor.webp');
+  background-position: 50% 50%;
+}
+
+#akshar-industry.aip.aip-fmcg {
+  --deep: #55170f;
+  --dark: #310b08;
+  --glow: #7d2a1c;
+  --on: #ffb79c;
+  --ac: #b6301b;
+  --tint: #fbf0ec;
+  --up: -24%;
+}
+
+#akshar-industry.aip.aip-fmcg .aip-picture {
+  background-image: url('images/industry-fmcg.webp');
+  background-position: 78% 60%;
+}
+
+#akshar-industry.aip.aip-ai-technology {
+  --deep: #2a1f63;
+  --dark: #130f38;
+  --glow: #46359a;
+  --on: #c9b8ff;
+  --ac: #5f3ccb;
+  --tint: #f1eefb;
+  --up: -27%;
+  --m1: 24%;
+  --m2: 40%;
+  --m3: 62%;
+}
+
+#akshar-industry.aip.aip-ai-technology .aip-picture {
+  background-image: url('images/industry-ai-technology.webp');
+  background-position: 94% 40%;
+}
+
+#akshar-industry.aip.aip-gcc {
+  --deep: #123f60;
+  --dark: #0b2740;
+  --glow: #1f5d88;
+  --on: #ffb765;
+  --ac: #a94f06;
+  --tint: #fdf3e8;
+  --up: -42%;
+}
+
+#akshar-industry.aip.aip-gcc .aip-picture {
+  background-image: url('images/industry-gcc.webp');
+  background-position: 50% 50%;
+}
+
+/* ---------- The page ---------- */
+
+#akshar-industry.aip {
+  --header: 96px;
+  --ink: #0f2438;
+  --slate: #43535f;
+  --btn: #f39a1f;
+  --side: max(3vw, calc(50vw - 780px));
+  --u: clamp(11.6px, min(1vw, 1.8vh), 19px);
+  --gap: clamp(28px, 3.4vw, 66px);
+  display: block;
+  font-family: 'Akshar Manrope', Arial, sans-serif;
+  color: var(--ink);
+  text-align: left;
+  background: #fff;
+  font-size: 16px;
+  line-height: normal;
+  scroll-margin-top: var(--header);
+  -webkit-text-size-adjust: 100%;
+}
+
+#akshar-industry.aip h1,
+#akshar-industry.aip h2,
+#akshar-industry.aip h3,
+#akshar-industry.aip p,
+#akshar-industry.aip ul,
+#akshar-industry.aip ol,
+#akshar-industry.aip li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#akshar-industry.aip li {
+  display: block;
+}
+
+#akshar-industry.aip a {
+  text-decoration: none;
+}
+
+#akshar-industry.aip a:focus-visible {
+  outline: 3px solid var(--btn);
+  outline-offset: 3px;
+}
+
+#akshar-industry.aip .aip-screen {
+  position: relative;
+  min-height: calc(100vh - var(--header));
+  min-height: calc(100svh - var(--header));
+  padding: calc(var(--u) * 2.6) var(--side) calc(var(--u) * 2.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ---------- Buttons ---------- */
+
+#akshar-industry.aip .aip-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  padding: 0 1.35em;
+  min-height: 3.1em;
+  font-size: clamp(15px, min(0.95vw, 2vh), 18px);
+  font-weight: 800;
+  white-space: nowrap;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    border-color 0.2s;
+}
+
+#akshar-industry.aip .aip-button.aip-orange {
+  background: var(--btn);
+  color: #17120d;
+}
+
+#akshar-industry.aip .aip-button.aip-orange:hover {
+  background: #ffb347;
+}
+
+#akshar-industry.aip .aip-button.aip-outline {
+  border: 1.5px solid rgba(255, 255, 255, 0.7);
+  color: #fff;
+}
+
+#akshar-industry.aip .aip-button.aip-outline:hover {
+  background: #fff;
+  color: var(--deep);
+}
+
+/* ---------- Screen 1: the posts ---------- */
+
+#akshar-industry.aip .aip-posts-screen {
+  color: #fff;
+  background: linear-gradient(100deg, var(--deep) 0, var(--dark) 100%);
+  justify-content: space-between;
+}
+
+#akshar-industry.aip .aip-picture {
+  --m: linear-gradient(
+    90deg,
+    transparent var(--m1, 2%),
+    rgba(0, 0, 0, 0.35) var(--m2, 24%),
+    #000 var(--m3, 52%)
+  );
+  position: absolute;
+  top: var(--up, -14%);
+  right: 0;
+  width: 74%;
+  height: calc(100% - var(--up, -14%));
+  -webkit-mask-image: var(--m);
+  mask-image: var(--m);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+#akshar-industry.aip .aip-top {
+  position: relative;
+  max-width: min(58%, 960px);
+}
+
+#akshar-industry.aip h1 {
+  font-size: clamp(36px, min(3.9vw, 7.6vh), 78px);
+  line-height: 1.04;
+  letter-spacing: -0.038em;
+  font-weight: 800;
+  text-wrap: balance;
+}
+
+#akshar-industry.aip h1 span {
+  display: block;
+}
+
+#akshar-industry.aip h1 .aip-name {
+  font-size: clamp(17px, min(1.2vw, 2.4vh), 23px);
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  font-weight: 700;
+  color: var(--on);
+  margin-bottom: 0.75em;
+}
+
+#akshar-industry.aip .aip-top p {
+  font-size: clamp(17px, min(1.25vw, 2.5vh), 24px);
+  line-height: 1.45;
+  font-weight: 500;
+  color: #eef4f7;
+  margin-top: 0.9em;
+  max-width: 33em;
+  text-wrap: pretty;
+}
+
+#akshar-industry.aip .aip-top .aip-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: calc(var(--u) * 1.7);
+}
+
+#akshar-industry.aip .aip-posts {
+  position: relative;
+  background: linear-gradient(112deg, #fff 0, #fff 60%, #f3f6f9 100%);
+  color: var(--ink);
+  border-radius: 4px;
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.25),
+    0 14px 26px -8px rgba(3, 12, 24, 0.45),
+    0 34px 60px -22px rgba(3, 12, 24, 0.6);
+  padding: calc(var(--u) * 1.35) calc(var(--u) * 2) calc(var(--u) * 1.55);
+  margin-top: calc(var(--u) * 2);
+}
+
+#akshar-industry.aip .aip-posts .aip-posts-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 20px;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: calc(var(--u) * 0.7);
+}
+
+#akshar-industry.aip .aip-posts h2 {
+  font-size: clamp(18px, min(1.4vw, 2.8vh), 27px);
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  font-weight: 800;
+}
+
+#akshar-industry.aip .aip-posts .aip-posts-head p {
+  font-size: clamp(14px, min(0.9vw, 1.9vh), 17px);
+  font-weight: 600;
+  color: var(--slate);
+}
+
+#akshar-industry.aip .aip-posts .aip-groups {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: calc(var(--u) * 1.05);
+}
+
+#akshar-industry.aip .aip-posts .aip-groups > div {
+  padding: 0 calc(var(--u) * 1.5);
+  border-left: 1px solid #cfdae3;
+}
+
+#akshar-industry.aip .aip-posts .aip-groups > div:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+#akshar-industry.aip .aip-posts h3 {
+  font-size: clamp(15.5px, min(1.05vw, 2.2vh), 20px);
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  font-weight: 800;
+  color: var(--ac);
+  margin-bottom: 0.45em;
+}
+
+#akshar-industry.aip .aip-posts li {
+  font-size: clamp(15px, min(1.02vw, 2.15vh), 19.5px);
+  line-height: 1.62;
+  font-weight: 600;
+}
+
+/* ---------- Screens 2 and 3: heading and three columns ---------- */
+
+#akshar-industry.aip .aip-head {
+  display: grid;
+  grid-template-columns: 1fr minmax(300px, 31%);
+  gap: var(--gap);
+  align-items: end;
+}
+
+#akshar-industry.aip .aip-head h2 {
+  font-size: clamp(33px, min(3.35vw, 6.5vh), 66px);
+  line-height: 1.06;
+  letter-spacing: -0.036em;
+  font-weight: 800;
+  text-wrap: balance;
+}
+
+#akshar-industry.aip .aip-head p {
+  font-size: clamp(15px, min(0.98vw, 2.1vh), 19px);
+  line-height: 1.45;
+  font-weight: 600;
+  text-wrap: pretty;
+}
+
+#akshar-industry.aip .aip-head small {
+  display: block;
+  font-size: max(0.78em, 12.5px);
+  font-weight: 500;
+  margin-top: 0.35em;
+}
+
+@media (min-width: 701px) {
+  #akshar-industry.aip .aip-problems .aip-head h2 span {
+    white-space: nowrap;
+  }
+}
+
+#akshar-industry.aip .aip-three article {
+  position: relative;
+}
+
+#akshar-industry.aip .aip-three article + article::before {
+  content: '';
+  position: absolute;
+  left: calc(var(--gap) / -2);
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--ln);
+  opacity: 0.5;
+}
+
+#akshar-industry.aip .aip-three {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0 var(--gap);
+}
+
+#akshar-industry.aip .aip-three svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 15.5vh;
+  overflow: visible;
+}
+
+#akshar-industry.aip .aip-three h3 {
+  font-size: clamp(20px, min(1.62vw, 3.3vh), 32px);
+  line-height: 1.2;
+  letter-spacing: -0.028em;
+  font-weight: 800;
+  text-wrap: balance;
+}
+
+#akshar-industry.aip .aip-three h3 span {
+  display: block;
+}
+
+#akshar-industry.aip .aip-three p {
+  font-size: clamp(15px, min(1vw, 2.15vh), 19.5px);
+  line-height: 1.5;
+  font-weight: 500;
+  margin-top: 0.6em;
+  text-wrap: pretty;
+}
+
+/* ---------- Screen 2: the problems ---------- */
+
+#akshar-industry.aip .aip-problems {
+  --tx: #dbe6ec;
+  --tb: #fff;
+  --hot: var(--on);
+  --iv: var(--dark);
+  --ln: rgba(255, 255, 255, 0.52);
+  --sb: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  background:
+    radial-gradient(60% 90% at 66% 34%, var(--glow) 0, rgba(0, 0, 0, 0) 100%),
+    linear-gradient(165deg, var(--deep), var(--dark));
+  justify-content: space-evenly;
+  gap: calc(var(--u) * 1.6);
+}
+
+#akshar-industry.aip .aip-head p {
+  border-left: 3px solid var(--hot);
+  padding-left: 1.05em;
+}
+
+#akshar-industry.aip .aip-head b {
+  color: var(--hot);
+  font-weight: 800;
+}
+
+#akshar-industry.aip .aip-problems .aip-head p {
+  color: #fff;
+}
+
+#akshar-industry.aip .aip-problems .aip-head small {
+  color: #d3dee6;
+}
+
+#akshar-industry.aip .aip-problems h3 {
+  margin-top: calc(var(--u) * 1.7);
+  font-size: clamp(21px, min(1.82vw, 3.7vh), 36px);
+}
+
+#akshar-industry.aip .aip-problems .aip-three p {
+  color: #e3ebf0;
+}
+
+/* ---------- Screen 3: the answers ---------- */
+
+#akshar-industry.aip .aip-answers {
+  --tx: #43535f;
+  --tb: #0f2438;
+  --hot: var(--ac);
+  --iv: #fff;
+  --ln: #9db0bd;
+  --sb: #fff;
+  background: var(--tint);
+  justify-content: space-between;
+  gap: calc(var(--u) * 1.4);
+}
+
+#akshar-industry.aip .aip-answers .aip-head p {
+  color: var(--ink);
+}
+
+#akshar-industry.aip .aip-answers .aip-head small {
+  color: var(--slate);
+}
+
+#akshar-industry.aip .aip-answers .aip-quote {
+  font-weight: 700;
+  color: var(--slate);
+  margin-top: calc(var(--u) * 1.15);
+  font-size: clamp(14px, min(0.94vw, 2vh), 18px);
+}
+
+#akshar-industry.aip .aip-answers h3 {
+  margin-top: 0.22em;
+}
+
+#akshar-industry.aip .aip-answers .aip-three p:last-child {
+  color: #33444f;
+}
+
+#akshar-industry.aip .aip-answers .aip-three svg {
+  max-height: 13.5vh;
+}
+
+/* ---------- How we work, and the last question ---------- */
+
+#akshar-industry.aip .aip-how {
+  display: grid;
+  grid-template-columns: 1fr minmax(290px, 27%);
+  background: #fff;
+  border-radius: 4px;
+  box-shadow:
+    0 1px 2px rgba(10, 30, 50, 0.12),
+    0 16px 34px -18px rgba(10, 30, 50, 0.4);
+  overflow: hidden;
+}
+
+#akshar-industry.aip .aip-how .aip-steps {
+  padding: calc(var(--u) * 1.35) calc(var(--u) * 1.8) calc(var(--u) * 1.4);
+}
+
+#akshar-industry.aip .aip-how h2 {
+  font-size: clamp(17px, min(1.25vw, 2.6vh), 24px);
+  line-height: 1.2;
+  letter-spacing: -0.022em;
+  font-weight: 800;
+}
+
+#akshar-industry.aip .aip-how ol {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  margin-top: calc(var(--u) * 0.95);
+}
+
+#akshar-industry.aip .aip-how li {
+  position: relative;
+  padding: 2.15em 1.1em 0 0;
+  font-size: clamp(14px, min(0.88vw, 1.9vh), 17px);
+  line-height: 1.4;
+  font-weight: 500;
+  color: var(--slate);
+}
+
+#akshar-industry.aip .aip-how li b {
+  display: block;
+  font-size: 1.13em;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  margin-bottom: 0.1em;
+}
+
+#akshar-industry.aip .aip-how li::before {
+  content: '';
+  position: absolute;
+  left: 0.4em;
+  right: -0.4em;
+  top: 0.62em;
+  height: 2px;
+  background: #cfdae3;
+}
+
+#akshar-industry.aip .aip-how li:last-child::before {
+  display: none;
+}
+
+#akshar-industry.aip .aip-how li::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.12em;
+  width: 1.1em;
+  height: 1.1em;
+  border-radius: 50%;
+  background: var(--ac);
+  border: 0.22em solid #fff;
+  box-shadow: 0 0 0 2px var(--ac);
+}
+
+#akshar-industry.aip .aip-how .aip-call {
+  background: linear-gradient(150deg, var(--deep), var(--dark));
+  color: #fff;
+  padding: calc(var(--u) * 1.3) calc(var(--u) * 1.7);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: calc(var(--u) * 0.85);
+}
+
+#akshar-industry.aip .aip-how .aip-call p {
+  font-size: clamp(18px, min(1.35vw, 2.8vh), 26px);
+  line-height: 1.2;
+  letter-spacing: -0.022em;
+  font-weight: 800;
+  text-wrap: balance;
+}
+
+#akshar-industry.aip .aip-how .aip-call .aip-phone {
+  color: #fff;
+  font-size: clamp(15px, min(0.95vw, 2vh), 18px);
+  font-weight: 700;
+}
+
+#akshar-industry.aip .aip-how .aip-call .aip-phone:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Small drawings (every class that begins with aip-d-) ---------- */
+
+#akshar-industry.aip svg text {
+  font-family: 'Akshar Manrope', Arial, sans-serif;
+  font-size: 14.5px;
+  font-weight: 600;
+  fill: var(--tx);
+}
+
+#akshar-industry.aip svg .aip-d-b {
+  font-weight: 800;
+  fill: var(--tb);
+}
+
+#akshar-industry.aip svg .aip-d-hb {
+  font-weight: 800;
+  fill: var(--hot);
+}
+
+#akshar-industry.aip svg .aip-d-sm {
+  font-size: 12.5px;
+}
+
+#akshar-industry.aip svg .aip-d-dk {
+  font-weight: 800;
+  fill: var(--deep);
+}
+
+#akshar-industry.aip svg .aip-d-iv {
+  font-weight: 800;
+  fill: var(--iv);
+}
+
+#akshar-industry.aip svg .aip-d-p {
+  font-size: 18px;
+}
+
+#akshar-industry.aip svg * {
+  vector-effect: none;
+}
+
+#akshar-industry.aip svg path,
+#akshar-industry.aip svg rect,
+#akshar-industry.aip svg circle {
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#akshar-industry.aip svg .aip-d-l {
+  stroke: var(--ln);
+}
+
+#akshar-industry.aip svg .aip-d-w {
+  stroke: var(--tb);
+}
+
+#akshar-industry.aip svg .aip-d-d {
+  stroke: var(--ln);
+  stroke-dasharray: 2 7;
+}
+
+#akshar-industry.aip svg .aip-d-x {
+  stroke: var(--hot);
+  stroke-width: 2.6;
+}
+
+#akshar-industry.aip svg .aip-d-h {
+  stroke: var(--hot);
+  stroke-width: 3;
+}
+
+#akshar-industry.aip svg .aip-d-h2 {
+  stroke: var(--hot);
+}
+
+#akshar-industry.aip svg .aip-d-x2 {
+  stroke: var(--hot);
+  stroke-dasharray: 3 7;
+}
+
+#akshar-industry.aip svg .aip-d-o,
+#akshar-industry.aip svg .aip-d-om * {
+  stroke: var(--ln);
+}
+
+#akshar-industry.aip svg .aip-d-wm * {
+  fill: var(--tb);
+}
+
+#akshar-industry.aip svg .aip-d-wf {
+  fill: var(--tb);
+}
+
+#akshar-industry.aip svg .aip-d-f,
+#akshar-industry.aip svg .aip-d-fm * {
+  fill: var(--hot);
+}
+
+#akshar-industry.aip svg .aip-d-sb {
+  fill: var(--sb);
+  stroke: var(--ln);
+  stroke-width: 1.4;
+}
+
+#akshar-industry.aip svg .aip-d-sg {
+  fill: var(--sb);
+  stroke: var(--hot);
+}
+
+#akshar-industry.aip svg .aip-d-wb {
+  fill: #fff;
+}
+
+#akshar-industry.aip svg .aip-d-xb {
+  stroke: var(--hot);
+  stroke-dasharray: 5 6;
+}
+
+#akshar-industry.aip svg .aip-d-k {
+  stroke: var(--iv);
+  stroke-width: 2.6;
+}
+
+#akshar-industry.aip svg .aip-d-x4 * {
+  stroke: var(--hot);
+  stroke-dasharray: 3 5;
+}
+
+#akshar-industry.aip svg .aip-d-bg {
+  fill: var(--deep);
+  stroke: var(--ln);
+}
+
+/* ---------- Movement: the answer draws itself into the picture, once ---------- */
+
+#akshar-industry.aip .aip-wait .aip-d-n {
+  opacity: 0;
+}
+
+#akshar-industry.aip .aip-wait .aip-d-r {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+#akshar-industry.aip .aip-run .aip-d-n {
+  transition: opacity 0.45s ease calc(0.25s + var(--i, 0) * 0.12s);
+}
+
+#akshar-industry.aip .aip-run .aip-d-r {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 0.9s ease 0.15s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #akshar-industry.aip .aip-wait .aip-d-n {
+    opacity: 1;
+  }
+
+  #akshar-industry.aip .aip-wait .aip-d-r {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* ---------- Low laptop screens ---------- */
+
+@media (min-width: 1101px) and (max-height: 760px) {
+  #akshar-industry.aip .aip-screen {
+    padding-top: calc(var(--u) * 2);
+    padding-bottom: calc(var(--u) * 1.6);
+  }
+
+  #akshar-industry.aip .aip-posts {
+    margin-top: calc(var(--u) * 1.3);
+    padding-top: calc(var(--u) * 1.1);
+    padding-bottom: calc(var(--u) * 1.15);
+  }
+
+  #akshar-industry.aip .aip-posts li {
+    line-height: 1.46;
+  }
+
+  #akshar-industry.aip h1 .aip-name {
+    margin-bottom: 0.45em;
+  }
+
+  #akshar-industry.aip .aip-top p {
+    margin-top: 0.6em;
+    max-width: 44em;
+  }
+
+  #akshar-industry.aip .aip-top .aip-buttons {
+    margin-top: calc(var(--u) * 1.25);
+  }
+
+  #akshar-industry.aip .aip-answers {
+    gap: calc(var(--u) * 1.05);
+  }
+
+  #akshar-industry.aip .aip-answers .aip-head h2 {
+    font-size: clamp(29px, min(2.75vw, 5.4vh), 44px);
+    white-space: nowrap;
+  }
+
+  #akshar-industry.aip .aip-answers .aip-head small {
+    display: none;
+  }
+
+  #akshar-industry.aip .aip-answers .aip-three svg {
+    max-height: 14.2vh;
+  }
+
+  #akshar-industry.aip .aip-answers .aip-quote {
+    margin-top: calc(var(--u) * 0.75);
+  }
+
+  #akshar-industry.aip .aip-answers .aip-three h3 {
+    font-size: clamp(19px, min(1.55vw, 3.05vh), 28px);
+    margin-top: 0.12em;
+  }
+
+  #akshar-industry.aip .aip-answers .aip-three p:last-child {
+    line-height: 1.42;
+    margin-top: 0.4em;
+  }
+
+  #akshar-industry.aip .aip-how .aip-steps {
+    padding-top: calc(var(--u) * 1);
+    padding-bottom: calc(var(--u) * 0.95);
+  }
+
+  #akshar-industry.aip .aip-how ol {
+    margin-top: calc(var(--u) * 0.6);
+  }
+
+  #akshar-industry.aip .aip-how li {
+    padding-top: 1.85em;
+    line-height: 1.34;
+  }
+
+  #akshar-industry.aip .aip-how .aip-call {
+    padding-top: calc(var(--u) * 0.9);
+    padding-bottom: calc(var(--u) * 0.9);
+    gap: calc(var(--u) * 0.6);
+  }
+
+  #akshar-industry.aip .aip-button {
+    min-height: 2.8em;
+  }
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 1100px) {
+  #akshar-industry.aip .aip-three article + article::before {
+    display: none;
+  }
+
+  #akshar-industry.aip .aip-screen {
+    min-height: 0;
+    padding: 44px 5% 46px;
+    gap: 34px !important;
+  }
+
+  #akshar-industry.aip .aip-top {
+    max-width: 78%;
+  }
+
+  #akshar-industry.aip .aip-picture {
+    --m: linear-gradient(90deg, rgba(0, 0, 0, 0.06), rgba(0, 0, 0, 0.2) 58%, #000 98%);
+    width: 100%;
+  }
+
+  #akshar-industry.aip .aip-posts .aip-groups {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 0;
+  }
+
+  #akshar-industry.aip .aip-posts .aip-groups > div:nth-child(odd) {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  #akshar-industry.aip .aip-head {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  #akshar-industry.aip .aip-head p {
+    max-width: 36em;
+  }
+
+  #akshar-industry.aip .aip-three {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  #akshar-industry.aip .aip-three article {
+    display: grid;
+    grid-template-columns: minmax(260px, 42%) 1fr;
+    gap: 0 34px;
+    align-items: center;
+  }
+
+  #akshar-industry.aip .aip-three svg {
+    grid-row: 1 / span 6;
+    max-height: none !important;
+  }
+
+  #akshar-industry.aip .aip-problems h3,
+  #akshar-industry.aip .aip-answers .aip-quote {
+    margin-top: 0;
+  }
+
+  #akshar-industry.aip .aip-how {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Phone ---------- */
+
+@media (max-width: 700px) {
+  #akshar-industry.aip {
+    --header: 78px;
+  }
+
+  #akshar-industry.aip .aip-screen {
+    padding: 34px 5.2% 38px;
+  }
+
+  #akshar-industry.aip .aip-posts-screen {
+    padding-top: min(56vw, 236px);
+    gap: 26px !important;
+  }
+
+  #akshar-industry.aip .aip-picture {
+    --m: linear-gradient(0deg, transparent 10%, rgba(0, 0, 0, 0.3) 32%, #000 64%);
+    top: 0;
+    height: min(74vw, 310px);
+  }
+
+  #akshar-industry.aip .aip-top {
+    max-width: none;
+  }
+
+  #akshar-industry.aip h1 {
+    font-size: clamp(34px, 10vw, 42px);
+  }
+
+  #akshar-industry.aip h1 .aip-name {
+    font-size: 17px;
+  }
+
+  #akshar-industry.aip .aip-top p {
+    font-size: 17.5px;
+  }
+
+  #akshar-industry.aip .aip-top .aip-buttons {
+    gap: 11px;
+    margin-top: 22px;
+  }
+
+  #akshar-industry.aip .aip-button {
+    font-size: 16px;
+    flex: 1 1 auto;
+    min-height: 52px;
+  }
+
+  #akshar-industry.aip .aip-posts {
+    margin: 0 -1.2%;
+    padding: 18px 18px 20px;
+  }
+
+  #akshar-industry.aip .aip-posts .aip-posts-head {
+    display: block;
+    padding-bottom: 10px;
+  }
+
+  #akshar-industry.aip .aip-posts h2 {
+    font-size: 21px;
+  }
+
+  #akshar-industry.aip .aip-posts .aip-posts-head p {
+    font-size: 14.5px;
+    margin-top: 2px;
+  }
+
+  #akshar-industry.aip .aip-posts .aip-groups {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-top: 15px;
+  }
+
+  #akshar-industry.aip .aip-posts .aip-groups > div {
+    padding: 0;
+    border: 0;
+  }
+
+  #akshar-industry.aip .aip-posts h3 {
+    font-size: 17px;
+    margin-bottom: 2px;
+  }
+
+  #akshar-industry.aip .aip-posts li {
+    display: inline;
+    font-size: 15.5px;
+    line-height: 1.5;
+  }
+
+  #akshar-industry.aip .aip-posts li:not(:last-child)::after {
+    content: ', ';
+  }
+
+  #akshar-industry.aip .aip-head h2 {
+    font-size: clamp(32px, 9.2vw, 38px);
+  }
+
+  #akshar-industry.aip .aip-head p {
+    font-size: 16px;
+  }
+
+  #akshar-industry.aip .aip-three article {
+    display: block;
+  }
+
+  #akshar-industry.aip .aip-problems h3 {
+    margin-top: 18px;
+  }
+
+  #akshar-industry.aip .aip-answers .aip-quote {
+    margin-top: 16px;
+    font-size: 15.5px;
+  }
+
+  #akshar-industry.aip .aip-three h3 {
+    font-size: 24px;
+  }
+
+  #akshar-industry.aip .aip-three p {
+    font-size: 16.5px;
+  }
+
+  #akshar-industry.aip .aip-how .aip-steps {
+    padding: 22px 20px 24px;
+  }
+
+  #akshar-industry.aip .aip-how h2 {
+    font-size: 21px;
+  }
+
+  #akshar-industry.aip .aip-how ol {
+    grid-template-columns: 1fr;
+    margin-top: 16px;
+    gap: 17px;
+  }
+
+  #akshar-industry.aip .aip-how li {
+    padding: 0 0 0 34px;
+    font-size: 15.5px;
+  }
+
+  #akshar-industry.aip .aip-how li::before {
+    left: 9px;
+    right: auto;
+    top: 10px;
+    bottom: -22px;
+    width: 2px;
+    height: auto;
+  }
+
+  #akshar-industry.aip .aip-how li::after {
+    top: 3px;
+    width: 18px;
+    height: 18px;
+  }
+
+  #akshar-industry.aip .aip-how .aip-call {
+    padding: 26px 20px 28px;
+    gap: 16px;
+  }
+
+  #akshar-industry.aip .aip-how .aip-call p {
+    font-size: 24px;
+  }
+
+  #akshar-industry.aip .aip-how .aip-call .aip-button {
+    width: 100%;
+  }
+
+  #akshar-industry.aip .aip-how .aip-call .aip-phone {
+    font-size: 17px;
+    padding: 6px 0;
+  }
+}

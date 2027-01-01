@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Share Your CV | Akshar Placement Consultancy</title>
+
+    <link rel="stylesheet" href="cv.css">
+    <script src="cv.js" defer></script>
+</head>
+
+<body>
+
+<main class="cv-page">
+
+    <a href="home.html" class="back-link">← Back to Home</a>
+
+    <section class="cv-container">
+
+        <div class="cv-intro">
+            <span class="eyebrow">YOUR NEXT OPPORTUNITY STARTS HERE</span>
+
+            <h1>Let's Build Your <span>Future.</span></h1>
+
+            <p>
+                Looking for your next career opportunity?
+                Share your CV with Akshar Placement Consultancy
+                and let us help you find the right path.
+            </p>
+
+            <div class="intro-points">
+                <div>✓ Explore career opportunities</div>
+                <div>✓ Connect with the right employers</div>
+                <div>✓ Take the next step in your career</div>
+            </div>
+        </div>
+
+        <div class="cv-form-card">
+
+            <div class="form-heading">
+                <h2>Share Your CV</h2>
+                <p>Fill in your details to get started.</p>
+            </div>
+
+            <!-- Replace /api/candidates with your actual backend endpoint -->
+            <form id="cvForm"
+                  action="/api/candidates"
+                  method="POST"
+                  enctype="multipart/form-data">
+
+                <div class="form-grid">
+
+                    <!-- First Name -->
+                    <div class="form-group">
+                        <label for="firstName">
+                            First Name <span>*</span>
+                        </label>
+
+                        <input type="text"
+                               id="firstName"
+                               name="firstName"
+                               placeholder="Enter first name"
+                               maxlength="80"
+                               autocomplete="given-name"
+                               required>
+                    </div>
+
+                    <!-- Last Name -->
+                    <div class="form-group">
+                        <label for="lastName">
+                            Last Name <span>*</span>
+                        </label>
+
+                        <input type="text"
+                               id="lastName"
+                               name="lastName"
+                               placeholder="Enter last name"
+                               maxlength="80"
+                               autocomplete="family-name"
+                               required>
+                    </div>
+
+                    <!-- Contact Number -->
+                    <div class="form-group full-width">
+                        <label for="contact">
+                            Contact Number <span>*</span>
+                        </label>
+
+                        <input type="tel"
+                               id="contact"
+                               name="contact"
+                               placeholder="Enter your mobile number"
+                               maxlength="20"
+                               autocomplete="tel"
+                               required>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group full-width">
+                        <label for="email">
+                            Email Address <span>*</span>
+                        </label>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="Enter your email address"
+                               maxlength="254"
+                               autocomplete="email"
+                               required>
+                    </div>
+
+                    <!-- Interested Industry -->
+                    <div class="form-group full-width">
+                        <label for="industry">
+                            Interested Industry <span>*</span>
+                        </label>
+
+                        <select id="industry"
+                                name="industry"
+                                required>
+
+                            <option value="" disabled selected>
+                                Select your preferred industry
+                            </option>
+
+                            <option value="Healthcare">
+                                Healthcare
+                            </option>
+
+                            <option value="Engineering, EPC & EV">
+                                Engineering, EPC & EV
+                            </option>
+
+                            <option value="Semiconductor">
+                                Semiconductor
+                            </option>
+
+                            <option value="FMCG & Food">
+                                FMCG & Food
+                            </option>
+
+                            <option value="AI/ML & Technology">
+                                AI/ML & Technology
+                            </option>
+
+                            <option value="Global Capability Centres">
+                                Global Capability Centres (GCC)
+                            </option>
+
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-divider"></div>
+
+                <!-- Resume Upload -->
+                <div class="upload-heading">
+                    <label>
+                        Upload Your Resume <span>*</span>
+                    </label>
+
+                    <small>PDF format only · Maximum 5 MB</small>
+                </div>
+
+                <label class="upload-area"
+                       for="cvFile"
+                       id="uploadArea">
+
+                    <div class="upload-symbol">
+                        <span>↑</span>
+                    </div>
+
+                    <strong>Upload your CV</strong>
+
+                    <p>
+                        Drag and drop your file here or
+                        <b>Browse</b>
+                    </p>
+
+                    <small>PDF files only (Max. 5 MB)</small>
+
+                </label>
+
+                <input type="file"
+                       id="cvFile"
+                       name="resume"
+                       accept=".pdf,application/pdf"
+                       required
+                       hidden>
+
+                <!-- File Preview -->
+                <div class="file-preview" id="filePreview" hidden>
+
+                    <div class="file-info">
+
+                        <div class="pdf-icon">PDF</div>
+
+                        <div>
+                            <strong id="fileName"></strong>
+                            <small id="fileSize"></small>
+                        </div>
+
+                    </div>
+
+                    <button type="button"
+                            id="removeFile"
+                            aria-label="Remove uploaded file">
+                        ×
+                    </button>
+
+                </div>
+
+                <!-- Consent -->
+                <div class="consent-area">
+
+                    <input type="checkbox"
+                           id="consent"
+                           name="consent"
+                           value="yes"
+                           required>
+
+                    <label for="consent">
+                        I agree to share my information with Akshar
+                        Placement Consultancy for recruitment and
+                        relevant career opportunities.
+                    </label>
+
+                </div>
+
+                <!-- Submit -->
+                <button type="submit"
+                        class="submit-btn"
+                        id="submitBtn">
+
+                    Share My CV <span>→</span>
+
+                </button>
+
+                <div id="formMessage"
+                     role="status"
+                     aria-live="polite">
+                </div>
+
+                <div class="privacy-text">
+                    Your information will be handled confidentially.
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <footer class="cv-footer">
+        <span>AKSHAR PLACEMENT CONSULTANCY</span>
+        <p>Your Success, Our Purpose</p>
+    </footer>
+
+</main>
+
+</body>
+</html>
